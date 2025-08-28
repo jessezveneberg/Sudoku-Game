@@ -1,0 +1,9 @@
+C:\Users\alyona\source\repos\SudokuGameUA\SudokuGameUA\obj\Debug\SudokuGameUA.csproj.AssemblyReference.cache
+C:\Users\alyona\source\repos\SudokuGameUA\SudokuGameUA\obj\Debug\SudokuGameUA.Properties.Resources.resources
+C:\Users\alyona\source\repos\SudokuGameUA\SudokuGameUA\obj\Debug\SudokuGameUA.csproj.GenerateResource.cache
+C:\Users\alyona\source\repos\SudokuGameUA\SudokuGameUA\obj\Debug\SudokuGameUA.csproj.CoreCompileInputs.cache
+C:\Users\alyona\source\repos\SudokuGameUA\SudokuGameUA\bin\Debug\SudokuGameUA.exe.config
+C:\Users\alyona\source\repos\SudokuGameUA\SudokuGameUA\bin\Debug\SudokuGameUA.exe
+C:\Users\alyona\source\repos\SudokuGameUA\SudokuGameUA\bin\Debug\SudokuGameUA.pdb
+C:\Users\alyona\source\repos\SudokuGameUA\SudokuGameUA\obj\Debug\SudokuGameUA.exe
+C:\Users\alyona\source\repos\SudokuGameUA\SudokuGameUA\obj\Debug\SudokuGameUA.pdb
